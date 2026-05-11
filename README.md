@@ -46,8 +46,7 @@ Modeli bilgisayarınızda çalıştırmak için linke tıklayarak https://drive.
 
 ## Veri Seti
 
-Veri seti asagidaki linkten temin edilebilir.
-https://www.kaggle.com/datasets/deadskull7/fer2013
+Veri seti bu linkten temin edilebilir. https://www.kaggle.com/datasets/deadskull7/fer2013
 
 ---
 
