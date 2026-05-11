@@ -32,7 +32,7 @@ python -m venv env
 pip install -r requirements.txt
 python -m uvicorn main:app --reload
 ```
-### Frontend
+### 2. Frontend
 ```bash
 cd frontend
 npm install
