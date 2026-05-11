@@ -44,7 +44,7 @@ Terminalde beliren linke (örn: http://localhost:5173) tıklayarak arayüze eri�
 Eğitilmiş modelin ağırlık dosyası (fer2013_model.h5) boyutu nedeniyle dışarıda barındırılmaktadır. 
 Modeli bilgisayarınızda çalıştırmak için linke tıklayarak https://drive.google.com/file/d/15jmY6ZUwOx9YMxqSGyDt4HeegdZiQ0lU/view?usp=sharing modeli indirin ve `backend` klasörünün içine yerleştirin.
 
-### Veri Seti
+## Veri Seti
 
 Veri seti asagidaki linkten temin edilebilir.
 https://www.kaggle.com/datasets/deadskull7/fer2013
