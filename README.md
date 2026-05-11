@@ -42,7 +42,7 @@ Terminalde beliren linke (örn: http://localhost:5173) tıklayarak arayüze eri�
 
 ## Model Dosyası
 Eğitilmiş modelin ağırlık dosyası (fer2013_model.h5) boyutu nedeniyle dışarıda barındırılmaktadır. 
-Modeli bilgisayarınızda çalıştırmak için [Buraya Tıklayarak https://drive.google.com/file/d/15jmY6ZUwOx9YMxqSGyDt4HeegdZiQ0lU/view?usp=sharing] modeli indirin ve `backend` klasörünün içine yerleştirin.
+Modeli bilgisayarınızda çalıştırmak için linke tıklayarak https://drive.google.com/file/d/15jmY6ZUwOx9YMxqSGyDt4HeegdZiQ0lU/view?usp=sharing modeli indirin ve `backend` klasörünün içine yerleştirin.
 
 ### Veri Seti
 
